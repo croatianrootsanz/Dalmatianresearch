@@ -1,4 +1,4 @@
-// Zrnovo Research Croatia - interactions & language toggle
+// Dalmatian Research - interactions & language toggle
 
 (function () {
   // Footer year
@@ -96,7 +96,7 @@
     enPlaceholders[el.getAttribute('data-i18n-placeholder')] = el.getAttribute('placeholder') || '';
   });
 
-  var hr = {
+  var hr = {"brand.location":"Korčula, Hrvatska","nav.international":"Međunarodna istraživanja","international.eyebrow":"Međunarodno rodoslovlje","international.title":"Istražite obje strane svoje obitelji.","international.lead":"John Mahoney istražuje obiteljsku povijest u Australiji, Novom Zelandu, Ujedinjenom Kraljevstvu i SAD-u. Bez obzira na to imate li hrvatsko, mješovito ili drugo podrijetlo, Tania i John mogu vam pomoći istražiti potpunije rodoslovlje ako to zapisi omogućuju.","international.au":"Australija","international.au.desc":"Obiteljska povijest i migracijski zapisi","international.nz":"Novi Zeland","international.nz.desc":"Obiteljske grane i lokalni zapisi","international.uk":"Ujedinjeno Kraljevstvo","international.uk.desc":"Obiteljske grane i povijesni zapisi","international.us":"Sjedinjene Američke Države","international.us.desc":"Obiteljske veze i povijest migracija","international.cta":"Pošaljite upit Johnu","contact.route":"Za istraživanja u Hrvatskoj obratite se Taniji. Za Australiju, Novi Zeland, UK, SAD ili mješovito podrijetlo <a href=\"international-research.html#john-enquiry\">obratite se izravno Johnu</a>.","nav.tools": "Besplatni alati", "nav.guides": "Vodiči", "nav.faq": "Pitanja", "new.eyebrow": "Vaša polazna točka", "new.title": "Približite svoju obiteljsku priču.", "new.lead": "Prikupite tragove i odredite što želite otkriti.", "new.surname": "Istraživanje prezimena", "new.surname.desc": "Istražite varijante zapisa prezimena.", "new.village": "Tražilica mjesta predaka", "new.village.desc": "Istražite mjesta na Korčuli i kartografske izvore.", "new.questionnaire": "Upitnik o obiteljskoj povijesti", "new.questionnaire.desc": "Pripremite sažetak za istraživanje.", "new.tree": "Obiteljsko stablo", "new.tree.desc": "Organizirajte obiteljske veze na svom uređaju.", "new.toolscta": "Istražite sve besplatne alate", "diaspora.eyebrow": "Preko generacija i oceana", "diaspora.title": "Vaši hrvatski korijeni, gdje god živjeli.", "diaspora.au": "Povežite australske migracijske zapise s hrvatskim mjestima podrijetla.", "diaspora.nz": "Istražite dalmatinsku obiteljsku povijest s Novog Zelanda.", "mobile.contact": "Pošaljite upit Taniji", "services.more1": "Saznajte više →", "services.more2": "Saznajte više →", "services.more3": "Saznajte više →", "services.more4": "Saznajte više →", "services.more5": "Saznajte više →", "services.more6": "Saznajte više →",
     'topbar.tag': 'Genealogija i istraživanje obiteljske povijesti',
     'nav.about': 'O meni',
     'nav.services': 'Usluge',
@@ -105,11 +105,11 @@
     'nav.contact': 'Kontakt',
 
     'hero.eyebrow': '<span class="eyebrow-line" aria-hidden="true"></span>Sa otoka Korčule',
-    'hero.title': 'Otkrijte svoje <em>hrvatske</em> korijene.',
-    'hero.lead': 'Osobno, temeljito istraživanje rodoslovlja na dalmatinskoj obali i šire &mdash; pomažem vam otkriti priče, zapise i mjesta iz kojih potječe vaša obitelj.',
+    'hero.title': 'Otkrijte svoje korijene.<br><em>Povežite se s baštinom.</em>',
+    'hero.lead': 'Tania s Korčule istražuje hrvatsku obiteljsku povijest, a John obiteljske grane u Australiji, Novom Zelandu, Ujedinjenom Kraljevstvu i SAD-u. Otkrijte više o svojoj obitelji, kamo god vode vaši korijeni.',
     'hero.cta': 'Zatražite konzultaciju',
-    'hero.cta2': 'Pogledajte usluge',
-    'hero.trust1num': 'Lokalno',
+    'hero.cta2': 'Besplatni alati za početak',
+    'hero.trust1num': 'Korčula',
     'hero.trust1label': 'Istraživanje na terenu',
     'hero.trust2num': 'Osobno',
     'hero.trust2label': 'Pristup s pažnjom',
@@ -118,13 +118,13 @@
 
     'about.eyebrow': '<span class="eyebrow-line" aria-hidden="true"></span>O meni',
     'about.title': 'Osobna povezanost s hrvatskom baštinom.',
-    'about.lead': 'Zrnovo Research Croatia mala je, osobna usluga istraživanja rodoslovlja sa sjedištem u selu <strong>Smokvica</strong> na otoku <strong>Korčuli</strong>.',
+    'about.lead': 'Dalmatian Research mala je, osobna usluga istraživanja rodoslovlja sa sjedištem u selu <strong>Smokvica</strong> na otoku <strong>Korčuli</strong>.',
     'about.p1': 'Ja sam <strong>Tania Matulović-Mahoney</strong>. Podrijetlom sam s Novog Zelanda, a prije nekoliko godina preselila sam se na Korčulu kako bih bila bliže korijenima svoje obitelji. To putovanje &mdash; pretraživanje arhiva, hodanje ulicama kojima su hodili moji preci i slaganje obiteljskih priča &mdash; potaknulo me da pomognem i drugima da učine isto.',
     'about.p2': 'Bilo da ste dio hrvatske dijaspore i želite saznati odakle dolazite, ili tražite određenu obiteljsku liniju, nudim pažljivo i lokalno istraživanje uz brigu i posvećenost koju vaša obiteljska povijest zaslužuje.',
     'about.role': 'Istraživačica i osnivačica',
 
     'services.eyebrow': '<span class="eyebrow-line" aria-hidden="true"></span>Usluge<span class="eyebrow-line" aria-hidden="true"></span>',
-    'services.title': 'Kako vam mogu pomoći',
+    'services.title': 'Kako vam možemo pomoći',
     'services.lead': 'Svaka je obiteljska priča drugačija. Opseg istraživanja može biti mali ili velik &mdash; od jednog zapisa do cjelovitog obiteljskog dosjea.',
     'services.s1.title': 'Istraživanje podrijetla',
     'services.s1.text': 'Istraživanje za dijasporu i sve koji žele pratiti svoje podrijetlo, s posebnim naglaskom na Korčulu, Dubrovačko-neretvansku županiju i dalmatinsku obalu &mdash; uz mogućnost pretrage i u drugim područjima prema potrebi.',
@@ -175,7 +175,7 @@
     'contact.whatsapp': 'WhatsApp',
     'contact.langnote': '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true" style="vertical-align:-2px; margin-right:6px;"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10Z"/></svg>Odgovaram na upite na engleskom i hrvatskom.',
 
-    'form.title': 'Pošaljite upit',
+    'form.title': 'Pošaljite upit Taniji',
     'form.name': 'Vaše ime',
     'form.email': 'Adresa e-pošte',
     'form.origin': 'Obiteljsko prezime ili mjesto podrijetla <span class="optional">(ako znate)</span>',
@@ -226,7 +226,7 @@
 
   // Initialize language (default EN)
   var saved = 'en';
-  try { saved = localStorage.getItem('zr-lang') || 'en'; } catch (e) { saved = 'en'; }
+  try { saved = new URLSearchParams(location.search).get('lang') || localStorage.getItem('zr-lang') || 'en'; } catch (e) { saved = 'en'; }
   if (saved !== 'hr' && saved !== 'en') saved = 'en';
   applyLang(saved);
 
