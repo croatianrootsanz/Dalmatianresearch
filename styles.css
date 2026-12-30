@@ -605,9 +605,9 @@ input, textarea {
 
 .about-photo {
   width: 100%;
-  aspect-ratio: 4 / 5;
+  aspect-ratio: 4 / 3;
   object-fit: cover;
-  filter: saturate(0.7) brightness(0.98) sepia(0.08);
+  object-position: center;
   display: block;
 }
 
