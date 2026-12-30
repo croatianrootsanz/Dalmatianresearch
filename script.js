@@ -1,4 +1,4 @@
-// Zrnovo Research Croatia - interactions & language toggle
+// Dalmatian Research - interactions & language toggle
 
 (function () {
   // Footer year
@@ -96,7 +96,7 @@
     enPlaceholders[el.getAttribute('data-i18n-placeholder')] = el.getAttribute('placeholder') || '';
   });
 
-  var hr = {
+  var hr = {"nav.tools": "Besplatni alati", "nav.guides": "Vodiči", "nav.faq": "Pitanja", "new.eyebrow": "Vaša polazna točka", "new.title": "Približite svoju obiteljsku priču.", "new.lead": "Prikupite tragove i odredite što želite otkriti.", "new.surname": "Istraživanje prezimena", "new.surname.desc": "Istražite varijante zapisa prezimena.", "new.village": "Tražilica mjesta predaka", "new.village.desc": "Istražite mjesta na Korčuli i kartografske izvore.", "new.questionnaire": "Upitnik o obiteljskoj povijesti", "new.questionnaire.desc": "Pripremite sažetak za istraživanje.", "new.tree": "Obiteljsko stablo", "new.tree.desc": "Organizirajte obiteljske veze na svom uređaju.", "new.toolscta": "Istražite sve besplatne alate", "diaspora.eyebrow": "Preko generacija i oceana", "diaspora.title": "Vaši hrvatski korijeni, gdje god živjeli.", "diaspora.au": "Povežite australske migracijske zapise s hrvatskim mjestima podrijetla.", "diaspora.nz": "Istražite dalmatinsku obiteljsku povijest s Novog Zelanda.", "mobile.contact": "Pošaljite upit Taniji", "services.more1": "Saznajte više →", "services.more2": "Saznajte više →", "services.more3": "Saznajte više →", "services.more4": "Saznajte više →", "services.more5": "Saznajte više →", "services.more6": "Saznajte više →",
     'topbar.tag': 'Genealogija i istraživanje obiteljske povijesti',
     'nav.about': 'O meni',
     'nav.services': 'Usluge',
@@ -105,10 +105,10 @@
     'nav.contact': 'Kontakt',
 
     'hero.eyebrow': '<span class="eyebrow-line" aria-hidden="true"></span>Sa otoka Korčule',
-    'hero.title': 'Otkrijte svoje <em>hrvatske</em> korijene.',
+    'hero.title': 'Otkrijte svoje korijene.<br><em>Povežite se s baštinom.</em>',
     'hero.lead': 'Osobno, temeljito istraživanje rodoslovlja na dalmatinskoj obali i šire &mdash; pomažem vam otkriti priče, zapise i mjesta iz kojih potječe vaša obitelj.',
     'hero.cta': 'Zatražite konzultaciju',
-    'hero.cta2': 'Pogledajte usluge',
+    'hero.cta2': 'Besplatni alati za početak',
     'hero.trust1num': 'Lokalno',
     'hero.trust1label': 'Istraživanje na terenu',
     'hero.trust2num': 'Osobno',
@@ -118,7 +118,7 @@
 
     'about.eyebrow': '<span class="eyebrow-line" aria-hidden="true"></span>O meni',
     'about.title': 'Osobna povezanost s hrvatskom baštinom.',
-    'about.lead': 'Zrnovo Research Croatia mala je, osobna usluga istraživanja rodoslovlja sa sjedištem u selu <strong>Smokvica</strong> na otoku <strong>Korčuli</strong>.',
+    'about.lead': 'Dalmatian Research mala je, osobna usluga istraživanja rodoslovlja sa sjedištem u selu <strong>Smokvica</strong> na otoku <strong>Korčuli</strong>.',
     'about.p1': 'Ja sam <strong>Tania Matulović-Mahoney</strong>. Podrijetlom sam s Novog Zelanda, a prije nekoliko godina preselila sam se na Korčulu kako bih bila bliže korijenima svoje obitelji. To putovanje &mdash; pretraživanje arhiva, hodanje ulicama kojima su hodili moji preci i slaganje obiteljskih priča &mdash; potaknulo me da pomognem i drugima da učine isto.',
     'about.p2': 'Bilo da ste dio hrvatske dijaspore i želite saznati odakle dolazite, ili tražite određenu obiteljsku liniju, nudim pažljivo i lokalno istraživanje uz brigu i posvećenost koju vaša obiteljska povijest zaslužuje.',
     'about.role': 'Istraživačica i osnivačica',
@@ -226,7 +226,7 @@
 
   // Initialize language (default EN)
   var saved = 'en';
-  try { saved = localStorage.getItem('zr-lang') || 'en'; } catch (e) { saved = 'en'; }
+  try { saved = new URLSearchParams(location.search).get('lang') || localStorage.getItem('zr-lang') || 'en'; } catch (e) { saved = 'en'; }
   if (saved !== 'hr' && saved !== 'en') saved = 'en';
   applyLang(saved);
 
